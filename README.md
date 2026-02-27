@@ -85,12 +85,6 @@ ESP8266_Login_Page/
 * WiFi Authentication Systems
 
 
-## Author
-
-SRIRAM KANNAN 
-
----
-
 ## License
 
 This project is licensed under the MIT License
